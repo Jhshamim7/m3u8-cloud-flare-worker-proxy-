@@ -43,6 +43,9 @@ export default {
       } else if (targetUrlObj.hostname.includes('mewstream.buzz')) {
          headers['Referer'] = 'https://megaplay.buzz/';
          headers['Origin'] = 'https://megaplay.buzz';
+      } else if (targetUrlObj.hostname.includes('s2.cinewave2.site')) {
+         headers['Referer'] = 'https://megaplay.buzz/';
+         headers['Origin'] = 'https://megaplay.buzz';
       }
 
       // Allow manual override via query parameters
